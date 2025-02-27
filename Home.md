@@ -73,8 +73,7 @@ When contributing code to go-idforge, please adhere to the following code style 
 If you have any questions, suggestions, or need assistance with your contributions, you can reach out to the project maintainers through the following channels:
 
 - Open an issue on the [[GitHub repository](https://github.com/mrityunjay-vashisth/go-idforge/issues)](https://github.com/mrityunjay-vashisth/go-idforge/issues) for general questions or discussions.
-- Join the [[go-idforge Slack community](https://go-idforge.slack.com/)](https://go-idforge.slack.com) for real-time interaction with other contributors and maintainers.
-- Send an email to [[mj.vashisth1@gmail.com](mailto:mj.vashisth1@gmail.com)](mailto:mj.vashisth1@gmail.com) for private inquiries or feedback.
+- Send an email to [[mrityunjayvashisth@gmail.com](mailto:mrityunjayvashisth@gmail.com)](mailto:mrityunjayvashisth@gmail.com) for private inquiries or feedback.
 
 We value all contributions and appreciate your effort in making go-idforge better. Thank you for your support!
 
